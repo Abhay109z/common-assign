@@ -1,0 +1,6 @@
+{
+  "name": "Commons — Mini Social Feed",
+  "description": "A dark, modern full-stack social post application with email authentication, text and image posts, instant likes, comments, and pagination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
